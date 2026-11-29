@@ -1,0 +1,5 @@
+{
+    "editor.wordBasedSuggestions": "off",
+    "editor.suggest.showKeywords": false,
+    "editor.quickSuggestionsDelay": 999999999
+}
