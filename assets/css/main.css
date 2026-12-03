@@ -4474,3 +4474,21 @@ body.is-preload #image-gallery .item.thumb img {
     color: #ffffff;
     margin: 0;
 }
+
+
+
+.hero-art {
+  display: block;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+#about-me p:last-of-type{
+	font-weight:700;
+}
+
+#about-me h4{
+	transform:rotate(90deg) translate(100px,-269px);
+	color: #0000004f
+}
