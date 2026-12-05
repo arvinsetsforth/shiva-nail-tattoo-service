@@ -4437,8 +4437,7 @@ body.is-preload #image-gallery .item.thumb img {
 
 
 /* Make the gallery section full width */
-#wrapper > section#image-gallery,
-#wrapper > section#place-to-offer-services{
+#wrapper > section#image-gallery{
     display: block;
     width: 100%;
     max-width: 100%;
@@ -4499,4 +4498,23 @@ body.is-preload #image-gallery .item.thumb img {
 #place-to-offer-services img{
 	display:block;
 
+}
+
+#wrapper #place-to-offer-services {
+  display: grid;
+  grid-template-areas: none;
+  grid-template-columns: 1fr 1fr;
+}
+
+/* Children: normal top-to-bottom layout */
+#wrapper #place-to-offer-services > section {
+  display: block;
+  margin: 0;
+}
+
+/* Wide screens: span the whole window */
+@media screen and (min-width: 1153px) {
+  #wrapper #place-to-offer-services {
+    width: 100vw;
+  }
 }
