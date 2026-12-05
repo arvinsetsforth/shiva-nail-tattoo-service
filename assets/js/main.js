@@ -292,3 +292,17 @@ function showTattoo(){
 	nailsQuestions.classList.add('hidden')
 	generalQuestions.classList.add('hidden')
 }
+
+
+const faqQuestions = document.querySelectorAll('#questions li');
+const faqAnswers = document.querySelectorAll('.faq-answer');
+
+faqQuestions.forEach((question) => {
+	question.addEventListener('click', () => {
+		const answer = document.getElementById(question.id.replace('q-', 'a-'));
+
+		faqAnswers.forEach((a) => a.classList.add('hidden'));
+		answer.classList.remove('hidden');
+	});
+});
+
