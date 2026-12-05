@@ -4500,21 +4500,32 @@ body.is-preload #image-gallery .item.thumb img {
 
 }
 
-#wrapper #place-to-offer-services {
-  display: grid;
-  grid-template-areas: none;
-  grid-template-columns: 1fr 1fr;
-}
 
-/* Children: normal top-to-bottom layout */
-#wrapper #place-to-offer-services > section {
+ #wrapper #place-to-offer-services > section {
   display: block;
   margin: 0;
 }
 
-/* Wide screens: span the whole window */
 @media screen and (min-width: 1153px) {
   #wrapper #place-to-offer-services {
+    display: grid;
     width: 100vw;
+    grid-template-areas: none;
+    grid-template-columns: 50vw 50vw;
+    grid-template-rows: auto auto;
+    row-gap: 3rem;
   }
+
+  #wrapper #place-to-offer-services > header {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  #wrapper #place-to-offer-services > section {
+    grid-column: 2;
+  }
+}
+
+#questions ul{
+	list-style-type:none;
 }

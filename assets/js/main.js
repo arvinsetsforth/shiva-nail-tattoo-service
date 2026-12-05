@@ -255,3 +255,40 @@ function showTattooServices(){
 	Array.from(nailServices).forEach((e) => e.classList.add('hidden'))
 	Array.from(tattooServices).forEach((e) => e.classList.remove('hidden'))
 }
+
+
+
+
+//show-questions-dropdownlist
+
+const generalQuestions = document.querySelector('.general-questions')
+const nailsQuestions = document.querySelector('.nails-questions')
+const eyebrowTattooQuestions = document.querySelector('.eyebrow-tattoo-questions')
+
+
+const general = document.querySelector('#general')
+const nails = document.querySelector('#nails')
+const tattoos = document.querySelector('#tattoo')
+
+general.addEventListener('click',showGeneral)
+nails.addEventListener('click',showNails)
+tattoos.addEventListener('click', showTattoo)
+
+function showGeneral(){
+	generalQuestions.classList.toggle('hidden')
+	nailsQuestions.classList.add('hidden')
+	eyebrowTattooQuestions.classList.add('hidden')
+}
+
+function showNails(){
+	nailsQuestions.classList.toggle('hidden')
+	generalQuestions.classList.add('hidden')
+	eyebrowTattooQuestions.classList.add('hidden')
+
+}
+
+function showTattoo(){
+	eyebrowTattooQuestions.classList.toggle('hidden')
+	nailsQuestions.classList.add('hidden')
+	generalQuestions.classList.add('hidden')
+}
