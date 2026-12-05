@@ -3312,7 +3312,7 @@ input, select, textarea {
 		}
 
 			#wrapper > section > header:before {
-				background: #43d9b8;
+				background: #800020;
 				content: '';
 				display: block;
 				margin-top: 1rem;
@@ -3325,7 +3325,7 @@ input, select, textarea {
 			}
 
 				#wrapper > section > header h1:before, #wrapper > section > header h2:before {
-					background: #43d9b8;
+					background: #880020;
 					content: '';
 					display: block;
 					height: 2px;
@@ -3334,7 +3334,7 @@ input, select, textarea {
 				}
 
 				#wrapper > section > header h1:after, #wrapper > section > header h2:after {
-					background: #43d9b8;
+					background: #880020;
 					border-radius: 0.5rem;
 					content: '';
 					display: block;
@@ -4437,7 +4437,8 @@ body.is-preload #image-gallery .item.thumb img {
 
 
 /* Make the gallery section full width */
-#wrapper > section#image-gallery {
+#wrapper > section#image-gallery,
+#wrapper > section#place-to-offer-services{
     display: block;
     width: 100%;
     max-width: 100%;
@@ -4448,7 +4449,7 @@ body.is-preload #image-gallery .item.thumb img {
 }
 
 /* Arrange gallery items horizontally */
-#image-gallery > div {
+#image-gallery > div{
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
@@ -4491,4 +4492,11 @@ body.is-preload #image-gallery .item.thumb img {
 #about-me h4{
 	transform:rotate(90deg) translate(100px,-269px);
 	color: #0000004f
+}
+
+
+
+#place-to-offer-services img{
+	display:block;
+
 }
