@@ -3312,7 +3312,7 @@ input, select, textarea {
 		}
 
 			#wrapper > section > header:before {
-				background: #800020;
+				background:#2ee4bb;
 				content: '';
 				display: block;
 				margin-top: 1rem;
@@ -3325,7 +3325,7 @@ input, select, textarea {
 			}
 
 				#wrapper > section > header h1:before, #wrapper > section > header h2:before {
-					background: #880020;
+					background:#2ee4bb;
 					content: '';
 					display: block;
 					height: 2px;
@@ -3334,7 +3334,7 @@ input, select, textarea {
 				}
 
 				#wrapper > section > header h1:after, #wrapper > section > header h2:after {
-					background: #880020;
+					background:#2ee4bb;
 					border-radius: 0.5rem;
 					content: '';
 					display: block;
@@ -4548,4 +4548,34 @@ body.is-preload #image-gallery .item.thumb img {
 
 #questions h4{
 	text-align:center;
+}
+
+
+
+
+.comments{
+	width: 94%;
+	height: 300px;
+	background:url('/images/fulls/05.jpg') 0 0 no-repeat;
+	text-align: center;
+
+}
+
+.comments p {
+	margin: 22% 0;
+}
+
+.buttons button{
+	width: 80%;
+}
+
+/* .buttons button:first-child{
+	text-align: left;
+	
+} */
+
+
+.buttons button{
+	text-align: left;
+	background: url('/images/arrow-icon.png') 80% 50% no-repeat;
 }

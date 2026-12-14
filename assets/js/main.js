@@ -306,3 +306,28 @@ faqQuestions.forEach((question) => {
 	});
 });
 
+const comments = document.querySelectorAll('.comment')
+const next = document.querySelector('#next-item')
+const previous = document.querySelector('#previous-item')
+
+
+next.addEventListener('click', showNext)
+
+let i = 0;
+function showNext(){
+	//hide the current comment
+	Array.from(comments).forEach((e => e.classList.add('hidden')))
+	//update the index
+	i++
+	// show the next comment
+	comments[i % 5].classList.toggle('hidden')
+}
+
+previous.addEventListener('click',showPrevious)
+
+function showPrevious(){
+	Array.from(comments).forEach((e => e.classList.add('hidden')))
+	i--
+	console.log(i)
+	comments[i % 5].classList.toggle('hidden')
+}
